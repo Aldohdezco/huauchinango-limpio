@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menos Basura en Huauchinango</title>
+  <meta name="description" content="Página escolar sobre la disminución de basura en Huauchinango, Puebla.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <audio id="bgMusic" src="m%C3%BAsica-cinematogr%C3%A1fica-inspiradora.mp3" loop preload="auto"></audio>
+
+  <header class="header">
+    <a class="brand" href="#inicio"><span>H</span> Huauchinango limpio</a>
+    <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#problema">Problema</a>
+      <a href="#datos">Datos</a>
+      <a href="#separacion">Separación</a>
+      <a href="#acciones">Acciones</a>
+      <a href="#video">Video</a>
+    </nav>
+    <button id="musicBtn" class="music-btn" type="button">Encender música</button>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-text">
+        <p class="tag">Proyecto escolar comunitario</p>
+        <h1>Menos basura, más vida para Huauchinango</h1>
+        <p>
+          La basura no solo ensucia las calles: también puede llegar a barrancas,
+          ríos, coladeras y áreas verdes. Reducirla ayuda a cuidar nuestra salud,
+          la imagen de la comunidad y el ambiente donde vivimos.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#acciones">Ver acciones</a>
+          <a class="btn" href="#datos">Ver análisis</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="problema" class="section split">
+      <div>
+        <p class="tag">El problema</p>
+        <h2>¿Por qué debemos disminuir la basura?</h2>
+        <p>
+          En Huauchinango, por su clima lluvioso y zonas con mucha vegetación,
+          los residuos tirados en la calle pueden ser arrastrados por el agua.
+          Esto provoca malos olores, contaminación visual, taponamientos y más
+          trabajo para quienes limpian la comunidad.
+        </p>
+        <p>
+          Disminuir basura significa producir menos residuos desde el inicio:
+          comprar solo lo necesario, evitar desechables, reutilizar materiales y
+          separar lo que sí puede aprovecharse.
+        </p>
+      </div>
+      <img class="photo" src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1000&q=75" alt="Persona recogiendo residuos plásticos en un espacio natural" loading="lazy">
+    </section>
+
+    <section id="datos" class="section">
+      <p class="tag">Análisis de información</p>
+      <h2>Datos para dimensionar el reto</h2>
+      <div class="stats">
+        <article><strong>103,946</strong><span>habitantes registra Huauchinango en el Censo 2020.</span></article>
+        <article><strong>0.94 kg</strong><span>de residuos por persona al día se usa como referencia nacional.</span></article>
+        <article><strong>97.7 t</strong><span>de basura al día podría generar el municipio con esa referencia.</span></article>
+      </div>
+
+      <div class="info-grid">
+        <article class="card">
+          <h3>Composición estimada de residuos</h3>
+          <div class="bar" style="--v:46"><span>Orgánicos</span><b>46%</b></div>
+          <div class="bar" style="--v:18"><span>Plásticos</span><b>18%</b></div>
+          <div class="bar" style="--v:14"><span>Papel/cartón</span><b>14%</b></div>
+          <div class="bar" style="--v:10"><span>Vidrio/metal</span><b>10%</b></div>
+          <div class="bar" style="--v:12"><span>Otros</span><b>12%</b></div>
+        </article>
+
+        <article class="card">
+          <h3>¿Qué pasa si no separamos?</h3>
+          <p>
+            Cuando todo se mezcla, los reciclables se ensucian, los orgánicos
+            generan mal olor y se reduce la posibilidad de aprovechar materiales.
+          </p>
+          <p>
+            Separar en casa y en la escuela hace más fácil reciclar, compostar y
+            reducir lo que llega al camión recolector.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="separacion" class="section soft">
+      <p class="tag">Separación correcta</p>
+      <h2>¿Dónde va cada residuo?</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Tipo de residuo</th>
+              <th>Ejemplos</th>
+              <th>Qué hacer</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Orgánicos</td>
+              <td>Cáscaras, restos de fruta, hojas, café.</td>
+              <td>Usarlos para composta o separarlos en una bolsa distinta.</td>
+            </tr>
+            <tr>
+              <td>Reciclables limpios</td>
+              <td>Botellas PET, latas, papel, cartón, vidrio.</td>
+              <td>Enjuagar, aplastar si se puede y llevar a acopio.</td>
+            </tr>
+            <tr>
+              <td>No reciclables</td>
+              <td>Servilletas sucias, unicel sucio, envolturas mezcladas.</td>
+              <td>Reducir su consumo y depositarlos bien cerrados.</td>
+            </tr>
+            <tr>
+              <td>Residuos especiales</td>
+              <td>Pilas, electrónicos, aceite usado, medicamentos.</td>
+              <td>No tirarlos al bote común; buscar campañas o puntos seguros.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="acciones" class="section">
+      <p class="tag">Plan para la comunidad</p>
+      <h2>Acciones sencillas que sí se pueden hacer</h2>
+      <div class="actions">
+        <article><b>1</b><h3>Termo y lonchera</h3><p>Evita botellas, bolsas y platos desechables durante el receso.</p></article>
+        <article><b>2</b><h3>Botes rotulados</h3><p>Coloca letreros claros para orgánicos, reciclables y no reciclables.</p></article>
+        <article><b>3</b><h3>Composta escolar</h3><p>Aprovecha restos de fruta y hojas secas para áreas verdes.</p></article>
+        <article><b>4</b><h3>Brigada limpia</h3><p>Registra cada semana qué residuos se generan más y cómo reducirlos.</p></article>
+      </div>
+    </section>
+
+    <section id="video" class="section split">
+      <div>
+        <p class="tag">Multimedia</p>
+        <h2>Video para reflexionar</h2>
+        <p>
+          Este video sirve para iniciar la exposición y hablar sobre cómo una
+          persona o una familia puede producir menos basura con decisiones
+          diarias. Si el reproductor se bloquea, usa el enlace directo.
+        </p>
+        <a class="btn primary yt-btn" href="https://www.youtube.com/watch?v=NObL6NyKAQw" target="_blank" rel="noreferrer">Ver en YouTube</a>
+      </div>
+      <div class="video">
+        <video controls preload="metadata" poster="https://images.unsplash.com/photo-1604187351574-c75ca79f5807?auto=format&fit=crop&w=1000&q=70">
+          <source src="Zerowaste%20challenge_%20Can%20you%20live%20without%20waste_%20_%20El%20Reto_%20%C2%BFEs%20posible%20vivir%20sin%20hacer%20basura_.mp4" type="video/mp4">
+          Tu navegador no puede reproducir este video.
+        </video>
+      </div>
+    </section>
+
+    <section class="section challenge">
+      <p class="tag">Reto escolar</p>
+      <h2>Reto de 7 días: menos basura en mi mochila</h2>
+      <ol>
+        <li>Lunes: llevar termo.</li>
+        <li>Martes: evitar una envoltura innecesaria.</li>
+        <li>Miércoles: separar un reciclable limpio.</li>
+        <li>Jueves: reutilizar un frasco, hoja o bolsa.</li>
+        <li>Viernes: no comprar comida en unicel.</li>
+        <li>Sábado: separar orgánicos para composta.</li>
+        <li>Domingo: contarle el reto a la familia.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Proyecto escolar de Cultura Digital I y II. Huauchinango, Puebla.</p>
+    <p>Fuentes: <a href="https://www.inegi.org.mx/" target="_blank" rel="noreferrer">INEGI</a>, <a href="https://www.gob.mx/semarnat" target="_blank" rel="noreferrer">SEMARNAT</a>, <a href="https://datamexico.org/es/profile/geo/huauchinango" target="_blank" rel="noreferrer">DataMexico</a>.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
